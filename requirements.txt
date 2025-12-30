@@ -1,0 +1,5 @@
+PyQt6>=6.4.0
+pandas>=2.0.0
+azure-kusto-data>=4.0.0
+azure-identity>=1.14.0
+python-dotenv>=1.0.0
